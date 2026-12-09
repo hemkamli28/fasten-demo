@@ -1,0 +1,348 @@
+
+.page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    color: #172033;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0 24px;
+  }
+  
+  .container {
+    max-width: 1120px;
+    margin: 0 auto;
+  }
+  
+  /* Header */
+  .header {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e6eaf0;
+  }
+  
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #172f57;
+  }
+
+  
+  .headerTag {
+    font-size: 12px;
+    background: #eaf0ff;
+    color: #315bc0;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-weight: 600;
+  }
+  
+  /* Hero */
+  .hero {
+    margin-top: 32px;
+    padding: 45px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #102c56, #2358a5);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 280px;
+    overflow: hidden;
+  }
+  
+  .heroContent {
+    max-width: 580px;
+  }
+  
+  .eyebrow {
+    color: #a9caff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+  
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 16px 0;
+    font-weight: 700;
+  }
+  
+  .heroContent > p {
+    color: #d0def2;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 450px;
+    margin-bottom: 24px;
+  }
+  
+  .connectArea {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+  }
+  
+  .connectHint {
+    font-size: 11px;
+    color: #c4d6f1;
+  }
+  
+  /* Fasten button styling */
+  .connectArea fasten-stitch-element {
+    display: block;
+  }
+  
+  .heroVisual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-right: 45px;
+  }
+  
+  .visualCircle {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: grid;
+    place-items: center;
+  }
+  
+  .visualIcon {
+    width: 85px;
+    height: 85px;
+    border-radius: 24px;
+    background: white;
+    color: #2563eb;
+    display: grid;
+    place-items: center;
+    font-size: 48px;
+  }
+  
+  .visualText {
+    margin-top: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  
+  .visualText strong {
+    font-size: 13px;
+  }
+  
+  .visualText span {
+    font-size: 11px;
+    color: #c4d6f1;
+  }
+  
+  /* Connected systems */
+  .systemsSection {
+    margin-top: 42px;
+  }
+  
+  .sectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+  }
+  
+  .sectionHeader h2 {
+    font-size: 21px;
+    margin: 0 0 7px;
+    color: #172033;
+  }
+  
+  .sectionHeader p {
+    font-size: 13px;
+    color: #7b8495;
+    margin: 0;
+  }
+  
+  .countBadge {
+    background: #e9efff;
+    color: #315bc0;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .countBadge span {
+    font-weight: 800;
+    margin-right: 4px;
+  }
+  
+  /* Empty state */
+  .emptyState {
+    background: white;
+    border: 1px dashed #d7deea;
+    border-radius: 14px;
+    padding: 42px 20px;
+    text-align: center;
+  }
+  
+  .emptyIcon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 14px;
+    display: grid;
+    place-items: center;
+    background: #edf3ff;
+    color: #3266cb;
+    border-radius: 14px;
+    font-size: 25px;
+  }
+  
+  .emptyState h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+  }
+  
+  .emptyState p {
+    font-size: 13px;
+    color: #8a93a3;
+    margin: 0;
+  }
+  
+  /* System cards */
+  .systemGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 18px;
+  }
+  
+  .systemCard {
+    background: white;
+    padding: 22px;
+    border: 1px solid #e8ecf2;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(20, 40, 80, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  .systemCard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(20, 40, 80, 0.08);
+  }
+  
+  .cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .providerIcon {
+    width: 43px;
+    height: 43px;
+    background: #edf3ff;
+    color: #3266cb;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 24px;
+  }
+  
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #e9f8ef;
+    color: #19834a;
+    padding: 7px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  
+  .statusDot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #22a45d;
+  }
+  
+  .systemCard h3 {
+    font-size: 19px;
+    margin: 19px 0 5px;
+    color: #172033;
+  }
+  
+  .providerLabel {
+    font-size: 12px;
+    color: #8a93a3;
+    margin: 0;
+  }
+  
+  .cardDivider {
+    border-top: 1px solid #edf0f5;
+    margin: 18px 0;
+  }
+  
+  .connectionInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  
+  .connectionInfo span {
+    color: #8992a1;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  
+  .connectionInfo code {
+    font-size: 11px;
+    color: #44516a;
+    background: #f5f7fa;
+    padding: 9px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+  }
+  
+  /* Footer */
+  .footer {
+    margin-top: 55px;
+    padding: 22px 0;
+    border-top: 1px solid #e6eaf0;
+    display: flex;
+    justify-content: space-between;
+    color: #939cac;
+    font-size: 11px;
+  }
+  
+  @media (max-width: 700px) {
+    .page {
+      padding: 0 15px;
+    }
+  
+    .hero {
+      padding: 28px 22px;
+    }
+  
+    .hero h1 {
+      font-size: 28px;
+    }
+  
+    .heroVisual {
+      display: none;
+    }
+  
+    .sectionHeader {
+      align-items: flex-start;
+      gap: 12px;
+    }
+  
+    .footer {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  
